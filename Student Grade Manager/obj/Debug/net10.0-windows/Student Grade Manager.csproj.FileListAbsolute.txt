@@ -1,0 +1,16 @@
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\bin\Debug\net10.0-windows\Student Grade Manager.exe
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\bin\Debug\net10.0-windows\Student Grade Manager.deps.json
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\bin\Debug\net10.0-windows\Student Grade Manager.runtimeconfig.json
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\bin\Debug\net10.0-windows\Student Grade Manager.dll
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\bin\Debug\net10.0-windows\Student Grade Manager.pdb
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student_Grade_Manager.Form1.resources
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.csproj.GenerateResource.cache
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.AssemblyInfoInputs.cache
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.AssemblyInfo.cs
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.csproj.CoreCompileInputs.cache
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.dll
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\refint\Student Grade Manager.dll
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.pdb
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\Student Grade Manager.genruntimeconfig.cache
+C:\Users\Ramos\source\repos\Student Grade Manager\Student Grade Manager\obj\Debug\net10.0-windows\ref\Student Grade Manager.dll
