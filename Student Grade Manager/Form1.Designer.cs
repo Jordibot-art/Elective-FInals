@@ -44,10 +44,19 @@
             ScoreInput = new TextBox();
             Subjectname = new TextBox();
             panel3 = new Panel();
+            needwork = new Label();
+            bestsub = new Label();
+            standing = new Label();
+            average = new Label();
+            label9 = new Label();
+            label8 = new Label();
+            label7 = new Label();
+            label6 = new Label();
             Summary = new Label();
             Studentname = new Label();
             id = new Label();
             panel4 = new Panel();
+            label10 = new Label();
             Avgscore = new Label();
             labl = new Label();
             panel5 = new Panel();
@@ -58,15 +67,7 @@
             label4 = new Label();
             Graderecords = new ListBox();
             label5 = new Label();
-            label6 = new Label();
-            label7 = new Label();
-            label8 = new Label();
-            label9 = new Label();
-            label10 = new Label();
-            average = new Label();
-            standing = new Label();
-            bestsub = new Label();
-            needwork = new Label();
+            SavetoDB = new Button();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
             panel3.SuspendLayout();
@@ -138,7 +139,7 @@
             Addstudent.Font = new Font("Arial Narrow", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Addstudent.Location = new Point(13, 110);
             Addstudent.Name = "Addstudent";
-            Addstudent.Size = new Size(219, 42);
+            Addstudent.Size = new Size(113, 42);
             Addstudent.TabIndex = 7;
             Addstudent.Text = "+Add Student";
             Addstudent.UseVisualStyleBackColor = false;
@@ -146,6 +147,7 @@
             // 
             // panel1
             // 
+            panel1.Controls.Add(SavetoDB);
             panel1.Controls.Add(Firstname);
             panel1.Controls.Add(label1);
             panel1.Controls.Add(Lastname);
@@ -226,6 +228,90 @@
             panel3.Size = new Size(245, 126);
             panel3.TabIndex = 10;
             // 
+            // needwork
+            // 
+            needwork.AutoSize = true;
+            needwork.Font = new Font("Arial", 9F);
+            needwork.Location = new Point(149, 97);
+            needwork.Name = "needwork";
+            needwork.Size = new Size(47, 15);
+            needwork.TabIndex = 8;
+            needwork.Text = "label11";
+            needwork.Click += needwork_Click;
+            // 
+            // bestsub
+            // 
+            bestsub.AutoSize = true;
+            bestsub.Font = new Font("Arial", 9F);
+            bestsub.Location = new Point(149, 70);
+            bestsub.Name = "bestsub";
+            bestsub.Size = new Size(47, 15);
+            bestsub.TabIndex = 7;
+            bestsub.Text = "label11";
+            bestsub.Click += bestsub_Click;
+            // 
+            // standing
+            // 
+            standing.AutoSize = true;
+            standing.Font = new Font("Arial", 9F);
+            standing.Location = new Point(149, 49);
+            standing.Name = "standing";
+            standing.Size = new Size(47, 15);
+            standing.TabIndex = 6;
+            standing.Text = "label11";
+            standing.Click += standing_Click;
+            // 
+            // average
+            // 
+            average.AutoSize = true;
+            average.Font = new Font("Arial", 9F);
+            average.Location = new Point(149, 24);
+            average.Name = "average";
+            average.Size = new Size(47, 15);
+            average.TabIndex = 5;
+            average.Text = "label11";
+            average.Click += average_Click;
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Font = new Font("Arial", 9F);
+            label9.Location = new Point(6, 97);
+            label9.Name = "label9";
+            label9.Size = new Size(73, 15);
+            label9.TabIndex = 4;
+            label9.Text = "Needs work";
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Font = new Font("Arial", 9F);
+            label8.Location = new Point(6, 70);
+            label8.Name = "label8";
+            label8.Size = new Size(75, 15);
+            label8.TabIndex = 3;
+            label8.Text = "Best subject";
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Arial", 9F);
+            label7.Location = new Point(6, 49);
+            label7.Name = "label7";
+            label7.Size = new Size(56, 15);
+            label7.TabIndex = 2;
+            label7.Text = "Standing";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Arial", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label6.Location = new Point(6, 24);
+            label6.Name = "label6";
+            label6.Size = new Size(92, 15);
+            label6.TabIndex = 1;
+            label6.Text = "Overall average";
+            // 
             // Summary
             // 
             Summary.AutoSize = true;
@@ -251,7 +337,7 @@
             // 
             id.AutoSize = true;
             id.Font = new Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            id.Location = new Point(364, 7);
+            id.Location = new Point(546, 7);
             id.Name = "id";
             id.Size = new Size(65, 15);
             id.TabIndex = 12;
@@ -268,6 +354,16 @@
             panel4.Name = "panel4";
             panel4.Size = new Size(189, 46);
             panel4.TabIndex = 13;
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("Arial", 9F, FontStyle.Bold);
+            label10.Location = new Point(20, 27);
+            label10.Name = "label10";
+            label10.Size = new Size(63, 15);
+            label10.TabIndex = 2;
+            label10.Text = "out of 100";
             // 
             // Avgscore
             // 
@@ -369,99 +465,17 @@
             label5.TabIndex = 20;
             label5.Text = "Grade Records";
             // 
-            // label6
+            // SavetoDB
             // 
-            label6.AutoSize = true;
-            label6.Font = new Font("Arial", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label6.Location = new Point(6, 24);
-            label6.Name = "label6";
-            label6.Size = new Size(92, 15);
-            label6.TabIndex = 1;
-            label6.Text = "Overall average";
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Font = new Font("Arial", 9F);
-            label7.Location = new Point(6, 49);
-            label7.Name = "label7";
-            label7.Size = new Size(56, 15);
-            label7.TabIndex = 2;
-            label7.Text = "Standing";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Font = new Font("Arial", 9F);
-            label8.Location = new Point(6, 70);
-            label8.Name = "label8";
-            label8.Size = new Size(75, 15);
-            label8.TabIndex = 3;
-            label8.Text = "Best subject";
-            // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Font = new Font("Arial", 9F);
-            label9.Location = new Point(6, 97);
-            label9.Name = "label9";
-            label9.Size = new Size(73, 15);
-            label9.TabIndex = 4;
-            label9.Text = "Needs work";
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Font = new Font("Arial", 9F, FontStyle.Bold);
-            label10.Location = new Point(20, 27);
-            label10.Name = "label10";
-            label10.Size = new Size(63, 15);
-            label10.TabIndex = 2;
-            label10.Text = "out of 100";
-            // 
-            // average
-            // 
-            average.AutoSize = true;
-            average.Font = new Font("Arial", 9F);
-            average.Location = new Point(149, 24);
-            average.Name = "average";
-            average.Size = new Size(47, 15);
-            average.TabIndex = 5;
-            average.Text = "label11";
-            average.Click += average_Click;
-            // 
-            // standing
-            // 
-            standing.AutoSize = true;
-            standing.Font = new Font("Arial", 9F);
-            standing.Location = new Point(149, 49);
-            standing.Name = "standing";
-            standing.Size = new Size(47, 15);
-            standing.TabIndex = 6;
-            standing.Text = "label11";
-            standing.Click += standing_Click;
-            // 
-            // bestsub
-            // 
-            bestsub.AutoSize = true;
-            bestsub.Font = new Font("Arial", 9F);
-            bestsub.Location = new Point(149, 70);
-            bestsub.Name = "bestsub";
-            bestsub.Size = new Size(47, 15);
-            bestsub.TabIndex = 7;
-            bestsub.Text = "label11";
-            bestsub.Click += bestsub_Click;
-            // 
-            // needwork
-            // 
-            needwork.AutoSize = true;
-            needwork.Font = new Font("Arial", 9F);
-            needwork.Location = new Point(149, 97);
-            needwork.Name = "needwork";
-            needwork.Size = new Size(47, 15);
-            needwork.TabIndex = 8;
-            needwork.Text = "label11";
-            needwork.Click += needwork_Click;
+            SavetoDB.BackColor = Color.CornflowerBlue;
+            SavetoDB.Font = new Font("Arial Narrow", 9.75F, FontStyle.Bold);
+            SavetoDB.Location = new Point(132, 110);
+            SavetoDB.Name = "SavetoDB";
+            SavetoDB.Size = new Size(100, 42);
+            SavetoDB.TabIndex = 8;
+            SavetoDB.Text = "Save to DB";
+            SavetoDB.UseVisualStyleBackColor = false;
+            SavetoDB.Click += SavetoDB_Click;
             // 
             // Form1
             // 
@@ -538,5 +552,6 @@
         private Label bestsub;
         private Label standing;
         private Label average;
+        private Button SavetoDB;
     }
 }
